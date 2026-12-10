@@ -17,7 +17,10 @@ else
     echo "GRUB_THEME=\"$DEST/theme-$V.txt\"" >> /etc/default/grub
 fi
 # The theme is laid out for 1280x800 (16:10); other sizes still work, text just looks smaller or larger
-grep -q '^GRUB_GFXMODE=' /etc/default/grub || echo 'GRUB_GFXMODE="1280x800,auto"' >> /etc/default/grub
+# Run GRUB at the resolution the theme was built for (see resolution.txt), so the art is sharp
+RES="$(cat "$SRC/resolution.txt" 2>/dev/null || echo 2560x1600)"
+sed -i '/^GRUB_GFXMODE=/d' /etc/default/grub
+echo "GRUB_GFXMODE=\"$RES,auto\"" >> /etc/default/grub
 sed -i 's/^GRUB_TERMINAL_OUTPUT=.*console.*/#&/' /etc/default/grub   # a console-only setting hides themes
 if command -v update-grub >/dev/null; then update-grub
 elif command -v grub2-mkconfig >/dev/null; then grub2-mkconfig -o "$G/grub.cfg"

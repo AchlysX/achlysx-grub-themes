@@ -21,7 +21,7 @@ Works with Debian, Ubuntu, Mint and anything else using `update-grub`, plus Fedo
 
 ## Notes
 
-- Designed for a `1280x800` GRUB resolution (16:10). The installer sets `GRUB_GFXMODE="1280x800,auto"` only if you have no `GRUB_GFXMODE` yet. On 16:9 screens the art is stretched slightly.
+- Built for **2560x1600** (16:10) so the ASCII art is shown at full detail. The installer sets `GRUB_GFXMODE` to that resolution. If your screen is different, rebuild for it first (see below), e.g. `1920x1080`. Otherwise GRUB falls back to another mode and the menu text will be the wrong size.
 - Shows the GRUB countdown inside the frame. If your menu is hidden (`GRUB_TIMEOUT_STYLE=hidden` or `GRUB_TIMEOUT=0`), you won't see the theme at all.
 - The preview images are mock-ups rendered with the theme's own layout and fonts, not photos of a real boot.
 
@@ -30,7 +30,7 @@ Works with Debian, Ubuntu, Mint and anything else using `update-grub`, plus Fedo
 `src/` holds the full-size artwork. To change colours, positions or fonts, edit `build.py` and run:
 
 ```bash
-python3 build.py src/kitty.jpeg src/adventure.jpeg achlysx
+python3 build.py src/kitty.jpeg src/adventure.jpeg achlysx 1920x1080   # your screen's resolution
 ```
 
 Needs Python with Pillow, and `grub-mkfont` for the fonts (DejaVu Sans Mono).

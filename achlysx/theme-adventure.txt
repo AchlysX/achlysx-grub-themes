@@ -1,26 +1,26 @@
-# AchlysX GRUB theme — "adventure" variant (built by build.py)
+# AchlysX GRUB theme — "adventure" variant, built for 2560x1600 by build.py
 desktop-image: "adventure.png"
 desktop-color: "#000000"
 title-text: ""
-message-font: "DejaVu Sans Mono Regular 14"
+message-font: "DejaVu Sans Mono Regular 28"
 message-color: "#64ed2d"
 message-bg-color: "#000000"
-terminal-font: "DejaVu Sans Mono Regular 14"
+terminal-font: "DejaVu Sans Mono Regular 28"
 terminal-box: "terminal_box_*.png"
 
 + boot_menu {
-    left = 6%+10
-    top = 27%+7
-    width = 32%+4
+    left = 6%+20
+    top = 27%+15
+    width = 32%+7
     height = 47%
-    item_font = "DejaVu Sans Mono Regular 20"
-    selected_item_font = "DejaVu Sans Mono Bold 20"
+    item_font = "DejaVu Sans Mono Regular 40"
+    selected_item_font = "DejaVu Sans Mono Bold 40"
     item_color = "#64ed2d"
     selected_item_color = "#000000"
     selected_item_pixmap_style = "select-adventure_*.png"
-    item_height = 36
-    item_padding = 14
-    item_spacing = 8
+    item_height = 72
+    item_padding = 28
+    item_spacing = 16
     icon_width = 0
     icon_height = 0
     scrollbar = false
@@ -29,11 +29,11 @@ terminal-box: "terminal_box_*.png"
 + label {
     id = "__timeout__"
     text = "> AUTO-BOOT IN %d s"
-    font = "DejaVu Sans Mono Regular 14"
+    font = "DejaVu Sans Mono Regular 28"
     color = "#18dce8"
     align = "center"
-    left = 6%+10
-    top = 75%+7
-    width = 32%+4
-    height = 20
+    left = 6%+20
+    top = 75%+13
+    width = 32%+7
+    height = 40
 }
