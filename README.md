@@ -7,6 +7,8 @@ Two retro ASCII-terminal GRUB themes. The boot menu sits inside the frame drawn 
 | ![adventure](previews/adventure.png) | ![kitty](previews/kitty.png) |
 | Green and cyan, Adventure Time tree fort | Neon pink, Hello Kitty hacker |
 
+Pairs well with [achlysx-plymouth-terminal](https://github.com/AchlysX/achlysx-plymouth-terminal), a green terminal boot screen for after GRUB.
+
 ## Install
 
 ```bash
