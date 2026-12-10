@@ -9,10 +9,10 @@ terminal-font: "DejaVu Sans Mono Regular 14"
 terminal-box: "terminal_box_*.png"
 
 + boot_menu {
-    left = 6.77%
-    top = 27.92%
-    width = 32.29%
-    height = 47.02%
+    left = 6%+10
+    top = 27%+7
+    width = 32%+4
+    height = 47%
     item_font = "DejaVu Sans Mono Regular 20"
     selected_item_font = "DejaVu Sans Mono Bold 20"
     item_color = "#64ed2d"
@@ -32,8 +32,8 @@ terminal-box: "terminal_box_*.png"
     font = "DejaVu Sans Mono Regular 14"
     color = "#18dce8"
     align = "center"
-    left = 6.77%
-    top = 75.83%
-    width = 32.29%
+    left = 6%+10
+    top = 75%+7
+    width = 32%+4
     height = 20
 }

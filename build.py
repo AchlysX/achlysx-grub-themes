@@ -41,7 +41,12 @@ solid("terminal_box_c.png", (0, 0, 0))
 for name, v in VARIANTS.items():
     W, H, pad, CH = letterbox(v["src"], v["bg"])
     x0, y0, x1, y1 = v["box"]
-    pct = lambda n, d: f"{100 * n / d:.2f}%"
+    # GRUB only takes whole percentages, optionally plus pixels: "6%+10" (pixels for the 1280x800 mode)
+    def pct(n, d):
+        exact = n / d
+        whole = int(exact * 100)
+        px = round((exact - whole / 100) * (SW if d == W else SH))
+        return f"{whole}%+{px}" if px else f"{whole}%"
     solid(f"select-{name}_c.png", hexrgb(v["sel_bg"]))
     theme = f'''# AchlysX GRUB theme — "{name}" variant (built by build.py)
 desktop-image: "{v['bg']}"
