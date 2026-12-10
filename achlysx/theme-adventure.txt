@@ -1,0 +1,39 @@
+# AchlysX GRUB theme — "adventure" variant (built by build.py)
+desktop-image: "adventure.png"
+desktop-color: "#000000"
+title-text: ""
+message-font: "DejaVu Sans Mono Regular 14"
+message-color: "#64ed2d"
+message-bg-color: "#000000"
+terminal-font: "DejaVu Sans Mono Regular 14"
+terminal-box: "terminal_box_*.png"
+
++ boot_menu {
+    left = 6.77%
+    top = 27.92%
+    width = 32.29%
+    height = 47.02%
+    item_font = "DejaVu Sans Mono Regular 20"
+    selected_item_font = "DejaVu Sans Mono Bold 20"
+    item_color = "#64ed2d"
+    selected_item_color = "#000000"
+    selected_item_pixmap_style = "select-adventure_*.png"
+    item_height = 36
+    item_padding = 14
+    item_spacing = 8
+    icon_width = 0
+    icon_height = 0
+    scrollbar = false
+}
+
++ label {
+    id = "__timeout__"
+    text = "> AUTO-BOOT IN %d s"
+    font = "DejaVu Sans Mono Regular 14"
+    color = "#18dce8"
+    align = "center"
+    left = 6.77%
+    top = 75.83%
+    width = 32.29%
+    height = 20
+}
